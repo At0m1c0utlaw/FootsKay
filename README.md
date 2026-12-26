@@ -1,7 +1,7 @@
 # `kstuff.c` — full file inventory
 
 Source: Ghidra decompile dump `kstuff.c` (183,880 lines).
-This build is **not** the same build as the `0013*` exports: addresses are shifted
+This build is **not** the same build as my previous `0013*` exports: addresses are shifted
 (core is `FUN_0010a141`, main is `FUN_0012937c`). The design is the same.
 
 ## How to read this file
